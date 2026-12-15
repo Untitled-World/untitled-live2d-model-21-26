@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-live2d-model-21-26",
+  "kind": "live2d_model",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-live2d-model-21-26/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live2d-model-21-26/",
+  "status": "planned"
+}
